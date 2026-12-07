@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "startup-hook-check"
+version = "0.1.0"
+description = "Report .pth and other Python start-up hooks in wheels and site-packages without installing or running them."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["python", "supply-chain", "security", "wheel", "site-packages", "pth", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+startup-hook-check = "startup_hook_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/startup-hook-check"
+Repository = "https://github.com/bde-labs/startup-hook-check"
+Issues = "https://github.com/bde-labs/startup-hook-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["startup_hook_check*"]
